@@ -30,10 +30,11 @@ Essential performance requirements are as follows:
 
 2.	Essential Performance and Accuracy of ECG machine
 *only needed if automated measurements are provided by the machine
-a) Requirements for amplitude measurements – refer to Table GG.1 on pg.63
--Exclude the two biggest differences in the amplitude measurements. The difference for each remaining amplitude measurement shall not deviate from the reference value by more than ±25 μV for reference values ≤500 μV, or by more than 5 % or ±40 μV (whichever is greater) for reference values >500 μV.
-b) Requirements for absolute interval measurements – refer to Table GG.1 on pg 63
-c) Requirements for biological interval measurements – refer to Table GG.2 on pg. 64
+
+a)Requirements for amplitude measurements – refer to Table GG.1 on pg.63
+-Exclude the two biggest differences in the amplitude measurements. The difference for each remaining amplitude   measurement shall not deviate from the reference value by more than ±25 μV for reference values ≤500 μV, or by more than 5 % or ±40 μV (whichever is greater) for reference values >500 μV.
+b)Requirements for absolute interval measurements – refer to Table GG.1 on pg 63
+c)Requirements for biological interval measurements – refer to Table GG.2 on pg. 64
 
 3.	Filters (including line frequency interference filters)
 -Filters for line frequency interference suppression shall not introduce on the ECG report more than 50 μV peak-to-valley distortion of the signal in any lead when tested with the test ECG ANE20000 (on pg. 63 of Table GG.1).
