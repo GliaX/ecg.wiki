@@ -48,7 +48,7 @@ c) Requirements for biological interval measurements – refer to Table GG.2 on 
 -When exposed to electrical fast transients and bursts (via the power cord supply), the machine shall resume normal operation in the previous operation mode without loss of operator settings or stored data within 10 s. The machine shall comply with the requirements of amplitude measurements when the signal CAL20110 of Table GG.1 is applied.
 
 6.	Conducted Disturbances
-- When exposed to a conducted radio frequency voltage, via the power cord supply, the machine shall continue to perform its intended function. The machine shall comply with the requirements of amplitude measurements when the signal CAL20110 of Table GG.1 is applied. The difference for each amplitude measurement shall not deviate from the reference value by more than ± 50 μV for reference values ≤ 500 μV, or by more than 5% or ±100 μV (whichever is greater) for reference values > 500 μV.
+-When exposed to a conducted radio frequency voltage, via the power cord supply, the machine shall continue to perform its intended function. The machine shall comply with the requirements of amplitude measurements when the signal CAL20110 of Table GG.1 is applied. The difference for each amplitude measurement shall not deviate from the reference value by more than ± 50 μV for reference values ≤ 500 μV, or by more than 5% or ±100 μV (whichever is greater) for reference values > 500 μV.
 
 7.	Electrosurgery interference
 -When the machine is used together with high frequency surgical equipment, it shall return to previous operating mode within 10 s after exposure to the field produced by the high frequency surgical equipment, without loss of any stored data.
