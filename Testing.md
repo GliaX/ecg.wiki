@@ -60,4 +60,9 @@ As a result a set of ECG-like signals with well-defined amplitude-time character
 -	the hardware characteristics of analogue systems in terms of amplifier linearity, gain factors, weighting factors for lead networks, low and high frequency response, and signal reproduction on printed reports;
 -	the software performance, for example in terms of waveform detection, recognition of fiducial points, measurement of ECG parameters, etc.
 
+One of the major drawbacks of the CSE study is that their database is only available on CD-ROM at high cost (ie closed-source). In an effort to improve transparency, many freely available databases have been provided within PhysioNet, an open source research resource for complex physiological signals including the ECG. The website contains a large cache of clinically validated ECG signals, and also houses open-source software programs that can be used to view, process, and analysis these complex signals. In keeping with Glia’s ideology of making medical grade equipment that is easily accessible, using PhysioNet may be the ideal toolkit to test and validate a prototype ECG machine. 
+
+For a list of available ECG databases on PhysioNet, follow this link: https://physionet.org/physiobank/database/#ecg
+
+
 
