@@ -51,7 +51,7 @@ Essential performance requirements are as follows:
 7.	Electrosurgery interference
 -When the machine is used together with high frequency surgical equipment, it shall return to previous operating mode within 10 s after exposure to the field produced by the high frequency surgical equipment, without loss of any stored data.
 
-**Calibration Testing - CTS Test Atlas** - based on IEC 60601-2-25
+**Calibration Testing** - based on IEC 60601-2-25
 
 Electrocardiograms currently on the market fall into two categories: traditional analogue ECGs capable of printing ECG reports on paper or displaying them on a screen, and more modern digital ECGs with integrated signal processing, capable of making measurements and interpretative statements on the ECG report. A major goal of the European CTS-ECG project was to develop signals that can be fed into both older analogue and newer digital ECGs, and therefore be used for both signal reproduction verification on paper-strip as well as for computer programs which have been designed to analyse and interpret ECG reports. 
 
@@ -59,6 +59,8 @@ As a result a set of ECG-like signals with well-defined amplitude-time character
 
 -	the hardware characteristics of analogue systems in terms of amplifier linearity, gain factors, weighting factors for lead networks, low and high frequency response, and signal reproduction on printed reports;
 -	the software performance, for example in terms of waveform detection, recognition of fiducial points, measurement of ECG parameters, etc.
+
+**PhysioNet**
 
 One of the major drawbacks of the CSE study is that their database is only available on CD-ROM at high cost (ie closed-source). In an effort to improve transparency, many freely available databases have been provided within PhysioNet, an open source research resource for complex physiological signals including the ECG. The website contains a large cache of clinically validated ECG signals, and also houses open-source software programs that can be used to view, process, and analysis these complex signals. In keeping with Glia’s ideology of making medical grade equipment that is easily accessible, using PhysioNet may be the ideal toolkit to test and validate a prototype ECG machine. 
 
