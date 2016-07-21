@@ -1,4 +1,4 @@
 Welcome to the ecg wiki!
 
-* [[Literature Review]] - background literature
+* [[ECG Acquisition Hardware]] - device design
 * [[Testing]] - information about testing ECG
