@@ -1,4 +1,4 @@
-For a full review please follow the link: http://www.mit.edu/~gari/ecgbook/ch2.pdf
+This document is summarized from [ECG _Acquisition, Storage, Transmission, and Representation_ by Gari D. Clifford and Matt B. Oefinger](http://www.mit.edu/~gari/ecgbook/ch2.pdf).
 
 ## **Single Channel Architecture**
 
