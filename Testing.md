@@ -23,7 +23,9 @@ Essential performance requirements are as follows:
 
  a) Requirements for amplitude measurements – refer to Table GG.1 on pg.63
   * Exclude the two biggest differences in the amplitude measurements. The difference for each remaining amplitude   measurement shall not deviate from the reference value by more than ±25 μV for reference values ≤500 μV, or by more than 5 % or ±40 μV (whichever is greater) for reference values >500 μV.
+
  b) Requirements for absolute interval measurements – refer to Table GG.1 on pg 63
+
  c) Requirements for biological interval measurements – refer to Table GG.2 on pg. 64
 
 3.	Filters (including line frequency interference filters)
