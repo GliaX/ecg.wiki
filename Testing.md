@@ -1,5 +1,5 @@
 # Steps to ensuring safety of ECGs
-The following 8 points are based on design and development of a validation framework for ECG device stabilisation. This list is informative, not official. Think of these as the "10 Commandments of ECG" (except there are 8).
+The following 8 points are based on design and development of a validation framework for ECG device stabilisation. This list is informative, not official. Think of these as the "10 Commandments of ECG" (except there are 8). Please see http://www.msruas.ac.in/pdf_files/sastechJournals/Sept2013/11_Sreenath.pdf for more information and specifics.
 
 1. Insulate users from voltage fluctuations or electrical shocks
 2. ECG must detect signals of the heart only, and reject signals from other sources
